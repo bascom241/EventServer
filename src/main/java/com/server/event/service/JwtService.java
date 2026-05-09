@@ -1,0 +1,17 @@
+package com.server.event.service;
+
+import org.springframework.beans.factory.annotation.Value;
+import org.springframework.stereotype.Service;
+
+@Service
+public class JwtService {
+
+
+    @Value("${jwt.secret.key}")
+    private String secretkey;
+
+    
+
+
+
+}
